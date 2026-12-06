@@ -1,21 +1,18 @@
 # Status
 
-_Last updated: 2026-12-04_
+_Last updated: 2026-12-06_
+
+Open work lives in GitHub issues and PRs. This file is the big picture.
 
 ## Goal
-[What "done" looks like, e.g. a live marketing site on the Blooming Software domain with a working contact form.]
+A live one-page site on the Blooming Software domain that I can send to leads after a coffee chat, indexed by Google.
 
 ## Phase
-discovery
-
-## In progress
-- 
-
-## Next
-- Pick the stack and hosting.
+build
 
 ## Blocked / waiting on client
-- 
+- Domain not picked yet (needed for issue #3)
 
-## Done
+## Milestones
 - Project set up (2026-12-04)
+- Planned as issues #1 page, #2 SEO, #3 deploy (2026-12-06)
