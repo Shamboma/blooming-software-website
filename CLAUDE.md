@@ -11,8 +11,8 @@ Business context (offer, clients, pricing) lives in the Business HQ folder, `/mn
 
 ## Stack
 - Plain HTML and CSS. No framework, no build step, no npm dependencies.
-- Hosting: GitHub Pages, deployed from main (no Actions), domain bloomingsoftware.ca (issue #3)
-- Integrations: Cloudflare Web Analytics (cookieless, issue #3)
+- Hosting: GitHub Pages, deployed from main (no Actions), domain bloomingsoftware.ca, HTTPS by GitHub
+- Integrations: none. No analytics; Google Search Console covers search numbers.
 
 ## Commands
 - Setup: none
