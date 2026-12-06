@@ -11,13 +11,13 @@ Business context (offer, clients, pricing) lives in the Business HQ folder, `/mn
 
 ## Stack
 - Plain HTML and CSS. No framework, no build step, no npm dependencies.
-- Hosting: GitHub Pages via GitHub Actions, domain bloomingsoftware.ca (issue #3)
+- Hosting: GitHub Pages, deployed from main (no Actions), domain bloomingsoftware.ca (issue #3)
 - Integrations: Cloudflare Web Analytics (cookieless, issue #3)
 
 ## Commands
 - Setup: none
 - Run: `python3 -m http.server` in the repo root, then open http://localhost:8000
-- Check: W3C HTML validator (validator.w3.org/nu) and a WCAG AA contrast check
+- Check: W3C HTML validator (validator.w3.org/nu) and a WCAG AA contrast check. Visual checks (mobile/desktop) are done by Austin in his Windows browser; no headless browsers or screenshots in WSL.
 - Deploy: merge to main (GitHub Pages serves the repo root)
 
 ## Layout
