@@ -1,0 +1,22 @@
+# Blooming Software
+
+> Custom business software and AI automation for small businesses in Ottawa. I connect the tools you already use, then set up an AI that handles the busywork. You review everything before it goes out.
+
+I'm Austin O'Neill, a data engineer in Ottawa, Ontario. I build each hub myself.
+
+## What a hub does
+- Connects the tools a business already uses into one dashboard.
+- Takes plain requests like "Schedule next week's jobs" or "Chase every invoice over 30 days" and drafts the work. The owner reviews it, then it sends.
+- Answers questions from the business's own numbers, like "What were our slowest days last month, and why?"
+
+## How it works
+1. Paid discovery, 1–2 weeks: map the tools and pick the 3 things the hub should do first.
+2. Hub build: connect the tools, set up one dashboard and the AI.
+3. Monthly plan: hosting, AI, upkeep and small additions.
+
+## Who it's for
+Owners who use several tools that don't talk to each other: venues, trades, small e-commerce and agencies.
+
+## Contact
+- Email: austin.oneill@bloomingsoftware.ca
+- Website: https://bloomingsoftware.ca/
