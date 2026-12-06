@@ -1,0 +1,305 @@
+/* Blooming Software: one-page site. Colours and type follow HQ brand.md. */
+
+:root {
+  --violet: #5b21b6;
+  --violet-dark: #4c1d95;
+  --lavender: #ede9fe;
+  --ink: #1c1917;
+  --muted: #44403c;
+  --white: #ffffff;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --wrap: 68rem;
+  --space: clamp(4rem, 10vw, 8rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--violet);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--violet-dark);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--violet);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.narrow > * {
+  max-width: 44rem;
+}
+
+/* Header */
+
+.site-header {
+  padding: 1.5rem 0;
+}
+
+.wordmark {
+  font-weight: 700;
+  font-size: 1.125rem;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.wordmark:hover {
+  color: var(--violet);
+}
+
+/* Hero */
+
+.hero {
+  padding: clamp(3rem, 9vw, 7rem) 0 var(--space);
+}
+
+.hero h1 {
+  font-size: clamp(2.125rem, 5.5vw, 4rem);
+  max-width: 18ch;
+}
+
+.lead {
+  font-size: clamp(1.125rem, 2vw, 1.3125rem);
+  color: var(--muted);
+  max-width: 38rem;
+}
+
+.hero .lead {
+  margin-top: 1.5rem;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 2.5rem;
+  padding: 0.9rem 1.75rem;
+  border-radius: 0.5rem;
+  background: var(--violet);
+  color: var(--white);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--violet-dark);
+  color: var(--white);
+}
+
+/* Sections */
+
+.section {
+  padding-bottom: var(--space);
+}
+
+.band {
+  padding-top: var(--space);
+  margin-bottom: var(--space);
+  background: var(--lavender);
+}
+
+.section h2 {
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  margin-bottom: 2.5rem;
+}
+
+/* What a hub does */
+
+.examples {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+}
+
+.example {
+  background: var(--lavender);
+  border-radius: 0.75rem;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.example-label {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--violet);
+}
+
+.request {
+  font-size: 1.1875rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.approval {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(91, 33, 182, 0.25);
+  font-weight: 600;
+  color: var(--violet);
+}
+
+/* Demo */
+
+.demo {
+  margin: 0;
+}
+
+.demo-slot,
+.demo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 0.75rem;
+}
+
+.demo img {
+  height: auto;
+  object-fit: cover;
+}
+
+.demo-slot {
+  display: grid;
+  place-items: center;
+  background: var(--lavender);
+  border: 2px dashed rgba(91, 33, 182, 0.35);
+  color: var(--violet);
+  font-weight: 600;
+}
+
+.demo figcaption {
+  margin-top: 1rem;
+  color: var(--muted);
+  max-width: 44rem;
+}
+
+/* How it works */
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: step;
+  display: grid;
+  gap: 2.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+
+.steps li {
+  counter-increment: step;
+}
+
+.steps li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+  background: var(--violet);
+  color: var(--white);
+  font-weight: 700;
+}
+
+.steps h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.steps p {
+  color: var(--muted);
+}
+
+/* Who it's for */
+
+.tags {
+  list-style: none;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.tags li {
+  padding: 0.5rem 1.125rem;
+  border-radius: 999px;
+  background: var(--lavender);
+  font-weight: 600;
+}
+
+/* Contact */
+
+.contact h2 {
+  margin-bottom: 1.25rem;
+}
+
+.contact .lead {
+  margin-bottom: 0.5rem;
+  overflow-wrap: anywhere;
+}
+
+.contact .lead a {
+  font-weight: 600;
+}
+
+/* Footer */
+
+.site-footer {
+  padding: 2rem 0;
+  border-top: 1px solid var(--lavender);
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
