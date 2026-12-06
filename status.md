@@ -5,13 +5,13 @@ _Last updated: 2026-12-06_
 Open work lives in GitHub issues and PRs. This file is the big picture.
 
 ## Goal
-A live one-page site on the Blooming Software domain that I can send to leads after a coffee chat, indexed by Google.
+A live one-page site at https://bloomingsoftware.ca that I can send to leads after a coffee chat, indexed by Google.
 
 ## Phase
 build
 
 ## Blocked / waiting on client
-- Domain not picked yet (needed for issue #3)
+- 
 
 ## Milestones
 - Project set up (2026-12-04)

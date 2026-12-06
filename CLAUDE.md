@@ -13,8 +13,8 @@ Business context (offer, clients, pricing) lives in the Business HQ folder, `/mn
 _To be picked in issue #1 (static site, e.g. Astro). Fill these in then._
 - Language / runtime: [ ]
 - Framework: [ ]
-- Hosting: [ ] (issue #3; Vercel unless there's a reason not to)
-- Integrations: privacy-friendly analytics (issue #3)
+- Hosting: GitHub Pages via GitHub Actions, domain bloomingsoftware.ca (issue #3)
+- Integrations: Cloudflare Web Analytics (cookieless, issue #3)
 
 ## Commands
 - Setup: `[command]`
@@ -36,7 +36,7 @@ _To be picked in issue #1 (static site, e.g. Astro). Fill these in then._
 ## How we work
 1. **Plan:** in Claude chats. Each piece of work becomes one GitHub issue (goal, scope, done when, likely files, depends on).
 2. **Build:** `/issue <n>`: read the issue, check it against the code, show me a plan and wait for my OK, build on branch `<n>-<slug>`, run tests and lint, open a draft PR with `Closes #<n>`.
-3. **Done means:** CI is green and the draft PR is open. I review and squash-merge; the issue closes itself.
+3. **Done means:** the build check passes and the draft PR is open. I review and squash-merge; the issue closes itself.
 - One issue per session. `/clear` between issues.
 - Read only the files the task needs. Ask before large refactors.
 - When we settle something, add it to `decisions.md` with the date and tell me in one line.
