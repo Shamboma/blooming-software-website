@@ -17,7 +17,7 @@ Business context (offer, clients, pricing) lives in the Business HQ folder, `/mn
 ## Commands
 - Setup: none
 - Run: `python3 -m http.server` in the repo root, then open http://localhost:8000
-- Check: W3C HTML validator (validator.w3.org/nu) and a WCAG AA contrast check. Visual checks (mobile/desktop) are done by Austin in his Windows browser; no headless browsers or screenshots in WSL.
+- Check: W3C HTML validator (validator.w3.org/nu) and a WCAG AA contrast check. Check mobile (375px) and desktop (1440px) with headless Chrome screenshots.
 - Deploy: merge to main (GitHub Pages serves the repo root)
 
 ## Layout
