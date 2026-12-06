@@ -94,6 +94,15 @@ a:focus-visible {
   padding: clamp(3rem, 9vw, 7rem) 0 var(--space);
 }
 
+.eyebrow {
+  margin-bottom: 1.25rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--violet);
+  max-width: 48rem;
+}
+
 .hero h1 {
   font-size: clamp(2.125rem, 5.5vw, 4rem);
   max-width: 18ch;
@@ -287,6 +296,11 @@ a:focus-visible {
 
 .contact .lead a {
   font-weight: 600;
+}
+
+.contact .about {
+  margin-top: 1.5rem;
+  color: var(--muted);
 }
 
 /* Footer */
