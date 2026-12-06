@@ -21,7 +21,9 @@ Business context (offer, clients, pricing) lives in the Business HQ folder, `/mn
 - Deploy: merge to main (GitHub Pages serves the repo root)
 
 ## Layout
-- `[folder]/`: [what lives here]
+- `index.html`: the whole site, one page. All copy lives here; no JavaScript.
+- `styles.css`: all styles. Brand colours are CSS variables at the top.
+- `images/`: site images (add when the demo screenshot exists; `index.html` has a comment showing where it goes).
 
 ## Rules
 - Site copy follows `brand.md` in the Business HQ folder (one-liner, voice, examples, colours). Copy in the issue is the source; don't invent claims, clients or prices.
